@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sivasankari V | Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>Sivasankari V</h2>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Hi, I'm Sivasankari V</h1>
+        <p>Full Stack Developer | DSA | OOPS</p>
+        <a href="#projects" class="btn">View My Work</a>
+    </section>
+
+    <section id="about" class="container">
+        <h2>About Me</h2>
+        <p>
+            I am Sivasankari V from Perambalur, Tamil Nadu, India. 
+            I am passionate about becoming a Full Stack Developer and have a strong foundation in DSA and OOPS concepts.
+            Currently building projects to improve my skills and learn new technologies.
+        </p>
+    </section>
+
+    <section id="skills" class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <span>Full Stack Development</span>
+            <span>DSA</span>
+            <span>OOPS</span>
+            <span>MongoDB</span>
+            <span>Node.js</span>
+            <span>Express.js</span>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2>Projects</h2>
+        <!-- IDHU DHAN MUKKIYAM - DB data inga varum -->
+       <div id="project-list"></div> 
+    </section>
+    <section id="add-project" class="container">
+    <h2>Add New Project</h2>
+    <form id="projectForm">
+        <input type="text" id="title" placeholder="Project Title" required style="width:100%;padding:10px;margin:10px 0;">
+        <textarea id="description" placeholder="Project Description" required style="width:100%;padding:10px;margin:10px 0;"></textarea>
+        <input type="text" id="tech" placeholder="Tech: React, Node, MongoDB" required style="width:100%;padding:10px;margin:10px 0;">
+        <input type="text" id="link" placeholder="Project Link" required style="width:100%;padding:10px;margin:10px 0;">
+        <button type="submit" class="btn">Add Project</button>
+    </form>
+    <p id="projectStatus"></p>
+</section>
+
+    <section id="contact" class="container">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required style="width:100%;padding:10px;margin:10px 0;">
+            <input type="email" id="email" placeholder="Your Email" required style="width:100%;padding:10px;margin:10px 0;">
+            <textarea id="message" placeholder="Your Message" required style="width:100%;padding:10px;margin:10px 0;height:120px;"></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p id="formStatus"></p>
+    </section>
+
+   
+    <script src="script.js"></script>
+</body>
+</html>
